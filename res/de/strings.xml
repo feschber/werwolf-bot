@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<game>
+    <day>
+        <begin>Der {round}te Tag beginnt</begin>
+    </day>
+    <night>
+        <begin>Die {round}te Nacht beginnt</begin>
+    </night>
+    <roles>
+        <amor>
+            <name>Amor</name>
+            <commands>
+                <command>
+                    <name>love name1, name2</name>
+                    <help>Liebespaar auswählen</help>
+                <command>
+            </commands>
+        </amor>
+        <girl>
+            <name>Mädchen</name>
+            <commands/>
+        </girl>
+        <hunter>
+            <name>Jäger</name>
+            <commands/>
+
+        </hunter>
+        <seer>
+            <name>Seher</name>
+        </seer>
+        <villager>
+            <name>Dorfbewohner</name>
+        </villager>
+        <werewolf>
+            <name>Werwolf</name>
+        </werewolf>
+        <whore>
+            <name>Hure</name>
+        </whore>
+        <witch>
+            <name>Hexe</name>
+        </witch>
+    </roles>
+    <teams>
+        <village>Dorf</village>
+        <werewolf>Werwölfe</werewolf>
+    </teams>
+</game>

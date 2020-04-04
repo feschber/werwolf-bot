@@ -1,1 +1,3 @@
-A Discord server bot for playing Werewolf
+#Werwölfe von Düsterwald
+
+Ein Discord Server Bot für das Spiel "Werwölfe von Düsterwald"
