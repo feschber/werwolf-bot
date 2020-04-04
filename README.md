@@ -1,0 +1,1 @@
+A Discord server bot for playing Werewolf
